@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   viewBox="0 0 670 478"
+   height="478"
+   width="670"
+   version="1.1"
+   id="svg2">
+  <metadata
+     id="metadata8">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6" />
+  <rect
+     ry="11"
+     rx="11"
+     y="56"
+     x="382"
+     height="352"
+     width="251"
+     id="rect3340"
+     style="fill:none;stroke:#000000" />
+  <rect
+     style="fill:none;stroke:#000000"
+     id="rect4142"
+     width="234"
+     height="34"
+     x="48"
+     y="90"
+     rx="11"
+     ry="11" />
+  <rect
+     ry="11"
+     rx="11"
+     y="224"
+     x="48"
+     height="167"
+     width="234"
+     id="rect4144"
+     style="fill:none;stroke:#000000" />
+  <rect
+     ry="11"
+     rx="11"
+     y="324"
+     x="64"
+     height="50"
+     width="202"
+     id="rect4146"
+     style="fill:none;stroke:#000000" />
+  <rect
+     style="fill:none;stroke:#000000"
+     id="rect4148"
+     width="184"
+     height="50"
+     x="416"
+     y="341"
+     rx="11"
+     ry="11" />
+  <rect
+     style="fill:none;stroke:#000000"
+     id="rect4150"
+     width="218"
+     height="184"
+     x="399"
+     y="174"
+     rx="11"
+     ry="11" />
+  <use
+     height="100%"
+     width="100%"
+     transform="translate(0,67)"
+     id="use4152"
+     xlink:href="#rect4142"
+     y="0"
+     x="0" />
+  <rect
+     style="fill:none;stroke:#000000"
+     id="rect4142-0"
+     width="284"
+     height="351"
+     x="14"
+     y="48"
+     rx="11"
+     ry="11" />
+  <use
+     height="100%"
+     width="100%"
+     transform="translate(17,26)"
+     id="use4169"
+     xlink:href="#rect4142-0"
+     y="0"
+     x="0" />
+  <path
+     id="path4171"
+     d="M 364,468 C 88,468 79,466 79,234 79,57 132,10 240,10 424,10 332,153 389.5,223 448,294 656.5,206 656.5,363.5 656.5,470 476,468 364,468 Z"
+     style="fill:none;stroke:#000000" />
+  <text
+     id="text4173"
+     y="67.5"
+     x="99"
+     style="font-size:18px;font-family:'DejaVu Sans';text-anchor:middle;text-align:center;"
+     xml:space="preserve"><tspan
+       id="tspan4175"
+       style="text-anchor:middle;text-align:center;">Free Software</tspan></text>
+  <text
+     id="text4177"
+     y="109.5"
+     x="165"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4179"
+       style="text-align:center;text-anchor:middle">Public domain</tspan></text>
+  <text
+     id="text4181"
+     y="120"
+     x="165"
+     style="font-size:10px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4183"
+       style="text-align:center;text-anchor:middle">with source</tspan></text>
+  <text
+     id="text4185"
+     y="179"
+     x="165"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4187"
+       style="text-align:center;text-anchor:middle">Lax permissive licensing</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     x="165"
+     y="279.5"
+     id="text4189"><tspan
+       id="tspan4191"
+       style="text-align:center;text-anchor:middle">Copylefted</tspan></text>
+  <text
+     id="text4193"
+     y="356.5"
+     x="165"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4195"
+       style="text-align:center;text-anchor:middle">GPLed</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:18px;font-family:'DejaVu Sans'"
+     x="172"
+     y="417"
+     id="text4197"><tspan
+       id="tspan4199">Open Source</tspan></text>
+  <text
+     id="text4201"
+     y="120.5"
+     x="507"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4203"
+       style="text-align:center;text-anchor:middle">Proprietary</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     x="508"
+     y="239"
+     id="text4205"><tspan
+       id="tspan4207"
+       style="text-align:center;text-anchor:middle">Closed</tspan></text>
+  <text
+     id="text4209"
+     y="375.5"
+     x="508"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     xml:space="preserve"><tspan
+       id="tspan4211"
+       style="text-align:center;text-anchor:middle">Shareware</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:18px;font-family:'DejaVu Sans';text-align:center;text-anchor:middle"
+     x="340"
+     y="458.5"
+     id="text4213"><tspan
+       id="tspan4215"
+       style="text-align:center;text-anchor:middle">Free Download</tspan></text>
+</svg>
